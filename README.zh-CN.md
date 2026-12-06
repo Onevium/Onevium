@@ -10,7 +10,7 @@
 
 **Local-first · 本地优先**的桌面 AI 工作台。把多模型、浏览器、文件与业务工具组织在同一项目中，写代码、查资料、做图片，边执行，边检查成果。
 
-**[下载 Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [开始使用](https://onevium.com/zh/docs/getting-started) · [最新变化](releases/1.3.4.zh-CN.md)
+**[下载 Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [开始使用](https://onevium.com/zh/docs/getting-started) · [最新变化](releases/1.3.5.zh-CN.md)
 
 macOS（Apple Silicon 与 Intel）· Windows x64
 
@@ -62,28 +62,28 @@ Onevium 已在**客服、物流、跨境广告等行业的企业**中使用。�
 
 ## 最新变化
 
-### v1.3.4 · 实时回复、Gemini 推理与智谱 GLM-5.4
+### v1.3.5 · 本机 CLI、会话活动与存储
 
-最新进展保留到最终答复，Gemini 网关按所选档位推理，智谱 Coding Plan 增加 GLM-5.4，复制代码保留换行。
+在 AI 服务里接入本机已登录的 CLI，为兼容的 API 连接选择运行方式。活动视图按优先事项和日期整理会话，存储设置可查看占用最大的类别。
 
-[完整更新说明](releases/1.3.4.zh-CN.md)
+[完整更新说明](releases/1.3.5.zh-CN.md)
 
 <details>
-<summary>v1.3.3 · 资料空间、模型与每日复盘</summary>
+<summary>v1.3.4 · 实时回复、Gemini 推理与智谱 GLM-5.4</summary>
 
-[查看 1.3.3 更新与升级说明](releases/1.3.3.zh-CN.md)
+[查看 1.3.4 更新与升级说明](releases/1.3.4.zh-CN.md)
 
 </details>
 
 ## 下载 Onevium
 
-**当前稳定版：1.3.4。** [查看更新内容与升级须知](releases/1.3.4.zh-CN.md)。
+**当前稳定版：1.3.5。** [查看更新内容与升级须知](releases/1.3.5.zh-CN.md)。
 
 | 系统 | 下载 |
 | --- | --- |
-| macOS · Apple Silicon | [下载 arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.4/Onevium-1.3.4-arm64.dmg) |
-| macOS · Intel | [下载 x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.4/Onevium-1.3.4-x64.dmg) |
-| Windows · x64 | [下载 EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.4/Onevium-Setup-1.3.4.exe) |
+| macOS · Apple Silicon | [下载 arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-arm64.dmg) |
+| macOS · Intel | [下载 x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-x64.dmg) |
+| Windows · x64 | [下载 EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-Setup-1.3.5.exe) |
 
 **从 1.3.2 升级：** macOS 沿用固定 Onevium 签名，可在应用内更新并在条件允许时使用差量下载；旧 ad-hoc 测试包需手动安装一次。首次启动先备份和校验主数据库，再迁移数据；旧版不能直接打开新数据。资料空间需纳入整个数据目录的备份。请阅读[升级与恢复说明](https://onevium.com/zh/docs/installation#updates)。
 

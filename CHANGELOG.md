@@ -1,5 +1,13 @@
 # Release history / 版本记录
 
+## 1.3.5
+
+本机 CLI 账号和按服务选择运行方式、Windows 程序检查、会话活动视图、图片草稿、浏览器 Cookie 网站选择与存储明细。
+
+Local CLI accounts and per-service chat engines, Windows program checks, conversation activity, image drafts, browser cookie site selection, and a storage breakdown.
+
+[1.3.4 → 1.3.5 完整升级清单](releases/1.3.5.zh-CN.md) · [Complete upgrade notes](releases/1.3.5.md)
+
 ## 1.3.4
 
 Live progress and task recovery, sidebar ordering, browser takeover and recording, Space and file previews, GPT-6.2, Gemini 4 and GLM-5.4, scoped vault approvals, desktop startup and background updates.
