@@ -10,7 +10,7 @@
 
 **Local-first（ローカルファースト）**のデスクトップAIワークスペース。複数のモデル、ブラウザー、ファイル、業務ツールを同じプロジェクトにまとめ、コード作成、調査、画像制作を進めながら成果を確認できます。
 
-**[Oneviumをダウンロード](https://github.com/Onevium/Onevium/releases/latest)** · [はじめに（英語）](https://onevium.com/docs/getting-started) · [更新情報（英語）](releases/1.3.5.md)
+**[Oneviumをダウンロード](https://github.com/Onevium/Onevium/releases/latest)** · [はじめに（英語）](https://onevium.com/docs/getting-started) · [更新情報（英語）](releases/1.3.6.md)
 
 macOS（Apple Silicon / Intel）· Windows x64
 
@@ -60,21 +60,21 @@ Oneviumはすでに、**カスタマーサービス、物流、越境広告の�
 
 </details>
 
-## v1.3.5 の新機能
+## v1.3.6 の新機能
 
-AI サービスで、この端末にサインイン済みの CLI アカウントを接続できます。API サービスには互換性のある実行クライアントを選択できます。アクティビティ表示では優先事項と最近の会話を、ストレージ設定では容量を多く使っている項目を確認できます。
+複数の Git リポジトリを含むプロジェクトで、プッシュ先を選べるようになりました。CLI の会話は指定したメッセージまで戻すことができ、チーム図では子タスクの進捗とメッセージの送受信を確認できます。
 
-[更新情報（英語）](releases/1.3.5.md)
+[更新情報（英語）](releases/1.3.6.md)
 
 ## Oneviumをダウンロード
 
-**現在の安定版：1.3.5。** [変更内容とアップグレードの注意事項（英語）](releases/1.3.5.md)。
+**現在の安定版：1.3.6。** [変更内容とアップグレードの注意事項（英語）](releases/1.3.6.md)。
 
 | プラットフォーム | ダウンロード |
 | --- | --- |
-| macOS · Apple Silicon | [arm64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-arm64.dmg) |
-| macOS · Intel | [x64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-x64.dmg) |
-| Windows · x64 | [EXEをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-Setup-1.3.5.exe) |
+| macOS · Apple Silicon | [arm64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-arm64.dmg) |
+| macOS · Intel | [x64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-x64.dmg) |
+| Windows · x64 | [EXEをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-Setup-1.3.6.exe) |
 
 **1.3.2からの更新：** macOSでは同じOnevium署名を継続し、アプリ内更新と、利用可能な場合の差分ダウンロードに対応します。古いad-hocテスト版は一度手動でインストールしてください。初回起動時にデータベースをバックアップ・検証して移行します。Spaceを含むデータ全体を保管し、[更新と復元の説明（英語）](https://onevium.com/docs/installation#updates)をご確認ください。
 

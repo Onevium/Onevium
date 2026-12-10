@@ -10,7 +10,7 @@
 
 A **local-first desktop AI workspace**. Bring multiple models, browser pages, files, and business tools into one project. Write code, research, and create images while reviewing the results as you go.
 
-**[Download Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [Getting started](https://onevium.com/docs/getting-started) · [What's new](releases/1.3.5.md)
+**[Download Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [Getting started](https://onevium.com/docs/getting-started) · [What's new](releases/1.3.6.md)
 
 macOS (Apple Silicon & Intel) · Windows x64
 
@@ -62,11 +62,11 @@ These screenshots use the same 1.3.0 development demo described above.
 
 ## What's new
 
-### v1.3.5 · Local CLI accounts, conversation activity and storage
+### v1.3.6 · Git pushes, conversation rewind and team tasks
 
-Connect a signed-in local CLI or choose a compatible chat engine for an API service. Find priorities and recent conversations in Activity view and inspect the largest storage categories in Settings.
+Choose a repository before pushing, rewind a CLI conversation to an earlier message, and follow nested tasks and message direction in the team diagram.
 
-[Full release notes](releases/1.3.5.md)
+[Full release notes](releases/1.3.6.md)
 
 <details>
 <summary>v1.3.4 · Live replies, Gemini reasoning and GLM-5.4</summary>
@@ -77,13 +77,13 @@ Connect a signed-in local CLI or choose a compatible chat engine for an API serv
 
 ## Get Onevium
 
-**Stable release: 1.3.5.** [See the changes and upgrade notes](releases/1.3.5.md).
+**Stable release: 1.3.6.** [See the changes and upgrade notes](releases/1.3.6.md).
 
 | Platform | Download |
 | --- | --- |
-| macOS · Apple Silicon | [Download arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-arm64.dmg) |
-| macOS · Intel | [Download x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-x64.dmg) |
-| Windows · x64 | [Download EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-Setup-1.3.5.exe) |
+| macOS · Apple Silicon | [Download arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-arm64.dmg) |
+| macOS · Intel | [Download x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-x64.dmg) |
+| Windows · x64 | [Download EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-Setup-1.3.6.exe) |
 
 **Upgrading from 1.3.2:** macOS keeps the same fixed Onevium signature and supports in-app updates with differential downloads when available. Older ad-hoc test builds need one manual installation. Startup backs up and verifies the main database before migration; older apps cannot open the new data. Include Space in a full data-directory backup. Read the [upgrade and recovery notes](https://onevium.com/docs/installation#updates).
 

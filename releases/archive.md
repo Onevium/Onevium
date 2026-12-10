@@ -1,9 +1,9 @@
 # Earlier release notes
 
-Latest: [1.3.4 English](1.3.4.md) · [1.3.4 中文](1.3.4.zh-CN.md) · [All recent versions](../CHANGELOG.md)
+[1.3.6 English](1.3.6.md) · [1.3.6 中文](1.3.6.zh-CN.md) · [All recent versions](../CHANGELOG.md)
 
 
-[Current release](1.2.0.md) · [Home](../README.md)
+[1.2.0 release](1.2.0.md) · [Home](../README.md)
 
 Archived from the earlier public README. These notes describe the releases named below, not the current platform support.
 

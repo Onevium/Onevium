@@ -1,5 +1,13 @@
 # Release history / 版本记录
 
+## 1.3.6
+
+多仓 Git 推送、官方 Codex CLI 安装、对话回退、模型筛选、团队任务关系图和 Nano Banana 3。
+
+Repository selection for Git pushes, official Codex CLI installation, conversation rewind, model filtering, team task diagrams and Nano Banana 3.
+
+[中文更新](releases/1.3.6.zh-CN.md) · [English release notes](releases/1.3.6.md)
+
 ## 1.3.5
 
 本机 CLI 账号和按服务选择运行方式、Windows 程序检查、会话活动视图、图片草稿、浏览器 Cookie 网站选择与存储明细。

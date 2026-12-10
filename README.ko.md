@@ -10,7 +10,7 @@
 
 **Local-first(로컬 우선)** 데스크톱 AI 작업 공간입니다. 여러 모델, 브라우저, 파일, 업무 도구를 하나의 프로젝트에 모아 코드 작성, 자료 조사, 이미지 제작을 진행하면서 결과를 확인하세요.
 
-**[Onevium 다운로드](https://github.com/Onevium/Onevium/releases/latest)** · [시작하기(영어)](https://onevium.com/docs/getting-started) · [새로운 기능(영어)](releases/1.3.5.md)
+**[Onevium 다운로드](https://github.com/Onevium/Onevium/releases/latest)** · [시작하기(영어)](https://onevium.com/docs/getting-started) · [새로운 기능(영어)](releases/1.3.6.md)
 
 macOS(Apple Silicon 및 Intel) · Windows x64
 
@@ -60,21 +60,21 @@ Onevium은 이미 **고객 서비스, 물류, 크로스보더 광고 분야의 �
 
 </details>
 
-## v1.3.5의 새로운 기능
+## v1.3.6의 새로운 기능
 
-AI 서비스에서 이 기기에 로그인한 CLI 계정을 연결하거나 API 서비스에 맞는 실행 클라이언트를 선택할 수 있습니다. 활동 보기에서 우선순위와 최근 대화를 확인하고, 저장 공간 설정에서 용량을 많이 차지하는 항목을 살펴보세요.
+여러 Git 저장소가 있는 프로젝트에서 푸시할 저장소를 선택할 수 있습니다. CLI 대화를 이전 메시지로 되돌릴 수 있고, 팀 관계도에서 하위 작업의 진행 상황과 메시지를 주고받은 대상을 확인할 수 있습니다.
 
-[업데이트 안내(영어)](releases/1.3.5.md)
+[업데이트 안내(영어)](releases/1.3.6.md)
 
 ## Onevium 다운로드
 
-**현재 안정 버전: 1.3.5.** [변경 사항 및 업그레이드 안내(영어)](releases/1.3.5.md).
+**현재 안정 버전: 1.3.6.** [변경 사항 및 업그레이드 안내(영어)](releases/1.3.6.md).
 
 | 플랫폼 | 다운로드 |
 | --- | --- |
-| macOS · Apple Silicon | [arm64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-arm64.dmg) |
-| macOS · Intel | [x64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-1.3.5-x64.dmg) |
-| Windows · x64 | [EXE 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.5/Onevium-Setup-1.3.5.exe) |
+| macOS · Apple Silicon | [arm64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-arm64.dmg) |
+| macOS · Intel | [x64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-x64.dmg) |
+| Windows · x64 | [EXE 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-Setup-1.3.6.exe) |
 
 **1.3.2에서 업데이트:** macOS는 같은 Onevium 서명을 유지하며 앱 내 업데이트와 가능한 경우 차등 다운로드를 지원합니다. 이전 ad-hoc 테스트 버전은 한 번 수동 설치해야 합니다. 처음 실행할 때 데이터베이스를 백업·검증한 후 이전합니다. Space를 포함한 전체 데이터를 보관하고 [업데이트 및 복구 안내(영어)](https://onevium.com/docs/installation#updates)를 확인하세요.
 
