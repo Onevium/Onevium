@@ -10,7 +10,7 @@
 
 **Local-first(로컬 우선)** 데스크톱 AI 작업 공간입니다. 여러 모델, 브라우저, 파일, 업무 도구를 하나의 프로젝트에 모아 코드 작성, 자료 조사, 이미지 제작을 진행하면서 결과를 확인하세요.
 
-**[Onevium 다운로드](https://github.com/Onevium/Onevium/releases/latest)** · [시작하기(영어)](https://onevium.com/docs/getting-started) · [새로운 기능(영어)](releases/1.3.6.md)
+**[Onevium 다운로드](https://github.com/Onevium/Onevium/releases/latest)** · [시작하기(영어)](https://onevium.com/docs/getting-started) · [새로운 기능(영어)](releases/1.3.7.md)
 
 macOS(Apple Silicon 및 Intel) · Windows x64
 
@@ -60,21 +60,21 @@ Onevium은 이미 **고객 서비스, 물류, 크로스보더 광고 분야의 �
 
 </details>
 
-## v1.3.6의 새로운 기능
+## v1.3.7의 새로운 기능
 
-여러 Git 저장소가 있는 프로젝트에서 푸시할 저장소를 선택할 수 있습니다. CLI 대화를 이전 메시지로 되돌릴 수 있고, 팀 관계도에서 하위 작업의 진행 상황과 메시지를 주고받은 대상을 확인할 수 있습니다.
+GPT-6.3 Astra를 선택하고 작업에 맞춰 추론 강도를 조절할 수 있습니다. 백그라운드 수신을 켜면 컴퓨터가 절전 모드에 들어가지 않고 인터넷에 연결된 동안 Onevium을 종료해도 메시지를 받을 수 있습니다. 앱을 다시 열면 같은 대화에서 같은 사람이 보낸 미답변 메시지에 한 번에 답할 수 있습니다.
 
-[업데이트 안내(영어)](releases/1.3.6.md)
+[업데이트 안내(영어)](releases/1.3.7.md)
 
 ## Onevium 다운로드
 
-**현재 안정 버전: 1.3.6.** [변경 사항 및 업그레이드 안내(영어)](releases/1.3.6.md).
+**현재 안정 버전: 1.3.7.** [변경 사항 및 업그레이드 안내(영어)](releases/1.3.7.md).
 
 | 플랫폼 | 다운로드 |
 | --- | --- |
-| macOS · Apple Silicon | [arm64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-arm64.dmg) |
-| macOS · Intel | [x64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-x64.dmg) |
-| Windows · x64 | [EXE 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-Setup-1.3.6.exe) |
+| macOS · Apple Silicon | [arm64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-1.3.7-arm64.dmg) |
+| macOS · Intel | [x64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-1.3.7-x64.dmg) |
+| Windows · x64 | [EXE 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-Setup-1.3.7.exe) |
 
 **1.3.2에서 업데이트:** macOS는 같은 Onevium 서명을 유지하며 앱 내 업데이트와 가능한 경우 차등 다운로드를 지원합니다. 이전 ad-hoc 테스트 버전은 한 번 수동 설치해야 합니다. 처음 실행할 때 데이터베이스를 백업·검증한 후 이전합니다. Space를 포함한 전체 데이터를 보관하고 [업데이트 및 복구 안내(영어)](https://onevium.com/docs/installation#updates)를 확인하세요.
 

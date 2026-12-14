@@ -1,6 +1,6 @@
 # Earlier release notes
 
-[1.3.6 English](1.3.6.md) · [1.3.6 中文](1.3.6.zh-CN.md) · [All recent versions](../CHANGELOG.md)
+[1.3.7 English](1.3.7.md) · [1.3.7 中文](1.3.7.zh-CN.md) · [All recent versions](../CHANGELOG.md)
 
 
 [1.2.0 release](1.2.0.md) · [Home](../README.md)

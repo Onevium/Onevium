@@ -1,5 +1,13 @@
 # Release history / 版本记录
 
+## 1.3.7
+
+新增 GPT-6.3 Astra 和五档 API 推理强度。四个聊天平台可在退出应用后继续在本机收件。修复渠道误报在线、团队关系图遗漏子会话等问题，并改进 HTTPS 推送和切换会话时的 Git 状态检查。
+
+Choose GPT-6.3 Astra with five reasoning levels through the API. Optionally receive messages from four platforms after quitting the app. This release also fixes stale channel status and missing child sessions in team diagrams, improves HTTPS push recovery and reduces Git scans when switching chats.
+
+[中文更新](releases/1.3.7.zh-CN.md) · [English release notes](releases/1.3.7.md)
+
 ## 1.3.6
 
 多仓 Git 推送、官方 Codex CLI 安装、对话回退、模型筛选、团队任务关系图和 Nano Banana 3。

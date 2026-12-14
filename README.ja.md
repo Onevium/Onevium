@@ -10,7 +10,7 @@
 
 **Local-first（ローカルファースト）**のデスクトップAIワークスペース。複数のモデル、ブラウザー、ファイル、業務ツールを同じプロジェクトにまとめ、コード作成、調査、画像制作を進めながら成果を確認できます。
 
-**[Oneviumをダウンロード](https://github.com/Onevium/Onevium/releases/latest)** · [はじめに（英語）](https://onevium.com/docs/getting-started) · [更新情報（英語）](releases/1.3.6.md)
+**[Oneviumをダウンロード](https://github.com/Onevium/Onevium/releases/latest)** · [はじめに（英語）](https://onevium.com/docs/getting-started) · [更新情報（英語）](releases/1.3.7.md)
 
 macOS（Apple Silicon / Intel）· Windows x64
 
@@ -60,21 +60,21 @@ Oneviumはすでに、**カスタマーサービス、物流、越境広告の�
 
 </details>
 
-## v1.3.6 の新機能
+## v1.3.7 の新機能
 
-複数の Git リポジトリを含むプロジェクトで、プッシュ先を選べるようになりました。CLI の会話は指定したメッセージまで戻すことができ、チーム図では子タスクの進捗とメッセージの送受信を確認できます。
+GPT-6.3 Astra を選択し、作業に合わせて推論の強度を調整できます。バックグラウンド受信を有効にすると、Onevium の終了後もパソコンがスリープせずネットワークに接続されている間は、メッセージを受信できます。次回起動時に、同じチャットで同じ人から届いた未返信のメッセージにまとめて返信できます。
 
-[更新情報（英語）](releases/1.3.6.md)
+[更新情報（英語）](releases/1.3.7.md)
 
 ## Oneviumをダウンロード
 
-**現在の安定版：1.3.6。** [変更内容とアップグレードの注意事項（英語）](releases/1.3.6.md)。
+**現在の安定版：1.3.7。** [変更内容とアップグレードの注意事項（英語）](releases/1.3.7.md)。
 
 | プラットフォーム | ダウンロード |
 | --- | --- |
-| macOS · Apple Silicon | [arm64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-arm64.dmg) |
-| macOS · Intel | [x64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-1.3.6-x64.dmg) |
-| Windows · x64 | [EXEをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.6/Onevium-Setup-1.3.6.exe) |
+| macOS · Apple Silicon | [arm64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-1.3.7-arm64.dmg) |
+| macOS · Intel | [x64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-1.3.7-x64.dmg) |
+| Windows · x64 | [EXEをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-Setup-1.3.7.exe) |
 
 **1.3.2からの更新：** macOSでは同じOnevium署名を継続し、アプリ内更新と、利用可能な場合の差分ダウンロードに対応します。古いad-hocテスト版は一度手動でインストールしてください。初回起動時にデータベースをバックアップ・検証して移行します。Spaceを含むデータ全体を保管し、[更新と復元の説明（英語）](https://onevium.com/docs/installation#updates)をご確認ください。
 
