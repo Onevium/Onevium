@@ -2,6 +2,10 @@
 
 ## 1.3.7
 
+**修订版**修复了已有预设连接看不到新模型的问题，模型设置优先展示当前推荐模型。已安装早期 1.3.7 的用户请重新下载安装包并覆盖安装。
+
+**Revised build.** Model settings now show the current recommendation first on existing preset connections, including those with custom API addresses. If you already installed an earlier 1.3.7 build, download the installer again and install over it.
+
 新增 GPT-6.3 Astra 和五档 API 推理强度。四个聊天平台可在退出应用后继续在本机收件。修复渠道误报在线、团队关系图遗漏子会话等问题，并改进 HTTPS 推送和切换会话时的 Git 状态检查。
 
 Choose GPT-6.3 Astra with five reasoning levels through the API. Optionally receive messages from four platforms after quitting the app. This release also fixes stale channel status and missing child sessions in team diagrams, improves HTTPS push recovery and reduces Git scans when switching chats.
