@@ -10,7 +10,7 @@
 
 **Local-first(로컬 우선)** 데스크톱 AI 작업 공간입니다. 여러 모델, 브라우저, 파일, 업무 도구를 하나의 프로젝트에 모아 코드 작성, 자료 조사, 이미지 제작을 진행하면서 결과를 확인하세요.
 
-**[Onevium 다운로드](https://github.com/Onevium/Onevium/releases/latest)** · [시작하기(영어)](https://onevium.com/docs/getting-started) · [새로운 기능(영어)](releases/1.3.7.md)
+**[Onevium 다운로드](https://github.com/Onevium/Onevium/releases/latest)** · [시작하기(영어)](https://onevium.com/docs/getting-started) · [새로운 기능(영어)](releases/1.3.8.md)
 
 macOS(Apple Silicon 및 Intel) · Windows x64
 
@@ -60,23 +60,23 @@ Onevium은 이미 **고객 서비스, 물류, 크로스보더 광고 분야의 �
 
 </details>
 
-## v1.3.7의 새로운 기능
+## v1.3.8의 새로운 기능
 
-GPT-6.3 Astra를 선택하고 작업에 맞춰 추론 강도를 조절할 수 있습니다. 백그라운드 수신을 켜면 컴퓨터가 절전 모드에 들어가지 않고 인터넷에 연결된 동안 Onevium을 종료해도 메시지를 받을 수 있습니다. 앱을 다시 열면 같은 대화에서 같은 사람이 보낸 미답변 메시지에 한 번에 답할 수 있습니다.
+하위 세션에 여러 단계로 작업을 위임하고 추가 지시를 보내거나 대기 중인 지시를 취소할 수 있습니다. 결과도 한곳에서 확인할 수 있습니다. AI 서비스에서 로컬 계정과 API 연결을 구분하고 지원되는 계정의 남은 사용량을 확인하세요. 음성 입력에 Qwen3-ASR을 추가했습니다.
 
-[업데이트 안내(영어)](releases/1.3.7.md)
+[업데이트 안내(영어)](releases/1.3.8.md)
 
 ## Onevium 다운로드
 
-**현재 안정 버전: 1.3.7.** [변경 사항 및 업그레이드 안내(영어)](releases/1.3.7.md).
+**현재 안정 버전: 1.3.8.** [변경 사항 및 업그레이드 안내(영어)](releases/1.3.8.md).
 
 | 플랫폼 | 다운로드 |
 | --- | --- |
-| macOS · Apple Silicon | [arm64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-1.3.7-arm64.dmg) |
-| macOS · Intel | [x64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-1.3.7-x64.dmg) |
-| Windows · x64 | [EXE 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.7/Onevium-Setup-1.3.7.exe) |
+| macOS · Apple Silicon | [arm64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-arm64.dmg) |
+| macOS · Intel | [x64 DMG 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-x64.dmg) |
+| Windows · x64 | [EXE 다운로드](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-Setup-1.3.8.exe) |
 
-**1.3.2에서 업데이트:** macOS는 같은 Onevium 서명을 유지하며 앱 내 업데이트와 가능한 경우 차등 다운로드를 지원합니다. 이전 ad-hoc 테스트 버전은 한 번 수동 설치해야 합니다. 처음 실행할 때 데이터베이스를 백업·검증한 후 이전합니다. Space를 포함한 전체 데이터를 보관하고 [업데이트 및 복구 안내(영어)](https://onevium.com/docs/installation#updates)를 확인하세요.
+업데이트 전에 전체 데이터 폴더를 백업하세요. 1.3.8 테스트 버전이나 이전 임시 서명 버전을 사용 중이면 앱을 종료하고 기존 데이터를 유지한 채 수동으로 덮어 설치하세요. [업데이트 및 복구 안내(영어)](https://onevium.com/docs/installation#updates)
 
 현재 안정 버전에는 Linux 또는 Windows arm64용 설치 파일이 없습니다. 설치 후 계정 로그인 또는 라이선스 활성화를 완료하고, 사용 가능한 모델 서비스를 연결하세요. [설치 및 호환성(영어)](https://onevium.com/docs/installation) · [기업 및 팀 문의(영어)](https://onevium.com/pricing).
 

@@ -1,5 +1,13 @@
 # Release history / 版本记录
 
+## 1.3.8
+
+增强多级任务委派和子会话结果汇总，区分本机账号与 API 连接，新增 Qwen3-ASR 本地语音识别。修复重复执行和重启后模型选择丢失等问题。
+
+Delegate work across nested sessions, review results together and check limits for supported local accounts. Added Qwen3-ASR dictation and fixed duplicate execution and lost model selections after restart.
+
+[中文更新](releases/1.3.8.zh-CN.md) · [English release notes](releases/1.3.8.md)
+
 ## 1.3.7
 
 **修订版**修复了已有预设连接看不到新模型的问题，模型设置优先展示当前推荐模型。已安装早期 1.3.7 的用户请重新下载安装包并覆盖安装。
