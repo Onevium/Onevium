@@ -10,7 +10,7 @@
 
 A **local-first desktop AI workspace**. Bring multiple models, browser pages, files, and business tools into one project. Write code, research, and create images while reviewing the results as you go.
 
-**[Download Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [Getting started](https://onevium.com/docs/getting-started) · [What's new](releases/1.3.8.md)
+**[Download Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [Getting started](https://onevium.com/docs/getting-started) · [What's new](releases/1.3.9.md)
 
 macOS (Apple Silicon & Intel) · Windows x64
 
@@ -62,11 +62,22 @@ These screenshots use the same 1.3.0 development demo described above.
 
 ## What's new
 
-### v1.3.8 · Child sessions, AI services and local dictation
+### v1.3.9 · A composer companion, Claude 5.6 and browser controls
+
+- **Composer companion** — A knitted star reacts as you type and as tasks progress. Customize or hide it in Settings → Personalization.
+- **Claude 5.6** — Choose Opus 5.6 or Sonnet 5.6 and keep your custom model mappings when you update.
+- **Built-in browser** — Follow the AI pointer or stop actions in one tab. Page screenshots leave out the pointer and lighting effects.
+
+[Full release notes](releases/1.3.9.md)
+
+<details>
+<summary>v1.3.8 · Child sessions, AI services and local dictation</summary>
 
 Delegate work across multiple levels, send follow-ups, withdraw queued instructions and review child sessions’ results together. AI services groups local accounts and API connections separately, with usage limits for supported accounts. Dictation now supports Qwen3-ASR on your device.
 
 [Full release notes](releases/1.3.8.md)
+
+</details>
 
 <details>
 <summary>v1.3.4 · Live replies, Gemini reasoning and GLM-5.4</summary>
@@ -77,15 +88,15 @@ Delegate work across multiple levels, send follow-ups, withdraw queued instructi
 
 ## Get Onevium
 
-**Stable release: 1.3.8.** [See the changes and upgrade notes](releases/1.3.8.md).
+**Stable release: 1.3.9.** [See the changes and upgrade notes](releases/1.3.9.md).
 
 | Platform | Download |
 | --- | --- |
-| macOS · Apple Silicon | [Download arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-arm64.dmg) |
-| macOS · Intel | [Download x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-x64.dmg) |
-| Windows · x64 | [Download EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-Setup-1.3.8.exe) |
+| macOS · Apple Silicon | [Download arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-1.3.9-arm64.dmg) |
+| macOS · Intel | [Download x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-1.3.9-x64.dmg) |
+| Windows · x64 | [Download EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-Setup-1.3.9.exe) |
 
-Back up your full data directory first. If you have a 1.3.8 test build or an older ad-hoc build, quit and install over it without removing your data. [Upgrade and recovery notes](https://onevium.com/docs/installation#updates)
+Back up your full data directory first. If you have a 1.3.9 test build or an older ad-hoc build, quit and install over it without removing your data. Version 1.3.8 cannot open the upgraded database. [Upgrade and recovery notes](https://onevium.com/docs/installation#updates)
 
 The current stable release has no Linux or Windows arm64 installer. Complete account sign-in or license activation, then connect an available model service. [Installation and compatibility](https://onevium.com/docs/installation) · [Team inquiries](https://onevium.com/pricing).
 

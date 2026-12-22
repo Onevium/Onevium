@@ -10,7 +10,7 @@
 
 **Local-first · 本地优先**的桌面 AI 工作台。把多模型、浏览器、文件与业务工具组织在同一项目中，写代码、查资料、做图片，边执行，边检查成果。
 
-**[下载 Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [开始使用](https://onevium.com/zh/docs/getting-started) · [最新变化](releases/1.3.8.zh-CN.md)
+**[下载 Onevium](https://github.com/Onevium/Onevium/releases/latest)** · [开始使用](https://onevium.com/zh/docs/getting-started) · [最新变化](releases/1.3.9.zh-CN.md)
 
 macOS（Apple Silicon 与 Intel）· Windows x64
 
@@ -62,11 +62,22 @@ Onevium 已在**客服、物流、跨境广告等行业的企业**中使用。�
 
 ## 最新变化
 
-### v1.3.8 · 指挥会话、AI 服务与本地语音输入
+### v1.3.9 · 输入框伙伴、Claude 5.6 与浏览器操作
+
+- **输入框伙伴** — 针织小星星会跟着打字和任务进度变换动作。在「设置 → 个性化」中可换装或关闭。
+- **Claude 5.6** — 新增 Opus 5.6 和 Sonnet 5.6，升级保留自定义模型映射。
+- **内置浏览器** — 跟随光标查看 AI 正在操作哪里，也能单独停止一个标签页的操作。截图会隐藏光标和光效。
+
+[完整更新说明](releases/1.3.9.zh-CN.md)
+
+<details>
+<summary>v1.3.8 · 指挥会话、AI 服务与本地语音输入</summary>
 
 在指挥会话中分派多级任务、追加要求、撤回排队指令，集中查看各个子会话的结果。「AI 服务」按本机账号和 API 连接分组，支持查询的账号可查看剩余额度。语音输入新增 Qwen3-ASR 本地识别。
 
 [完整更新说明](releases/1.3.8.zh-CN.md)
+
+</details>
 
 <details>
 <summary>v1.3.4 · 实时回复、Gemini 推理与智谱 GLM-5.4</summary>
@@ -77,15 +88,15 @@ Onevium 已在**客服、物流、跨境广告等行业的企业**中使用。�
 
 ## 下载 Onevium
 
-**当前稳定版：1.3.8。** [查看更新内容与升级须知](releases/1.3.8.zh-CN.md)。
+**当前稳定版：1.3.9。** [查看更新内容与升级须知](releases/1.3.9.zh-CN.md)。
 
 | 系统 | 下载 |
 | --- | --- |
-| macOS · Apple Silicon | [下载 arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-arm64.dmg) |
-| macOS · Intel | [下载 x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-x64.dmg) |
-| Windows · x64 | [下载 EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-Setup-1.3.8.exe) |
+| macOS · Apple Silicon | [下载 arm64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-1.3.9-arm64.dmg) |
+| macOS · Intel | [下载 x64 DMG](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-1.3.9-x64.dmg) |
+| Windows · x64 | [下载 EXE](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-Setup-1.3.9.exe) |
 
-升级前请先备份完整数据目录。使用同号测试版或旧版临时签名包时，请退出后手动覆盖安装，并保留原数据目录。[升级与恢复说明](https://onevium.com/zh/docs/installation#updates)
+升级前请先备份完整数据目录。使用同号测试版或旧版临时签名包时，请退出后手动覆盖安装，并保留原数据目录。升级后的数据库无法用 1.3.8 直接打开。[升级与恢复说明](https://onevium.com/zh/docs/installation#updates)
 
 当前稳定版没有 Linux 或 Windows arm64 安装包。安装后完成账号登录或授权激活，再连接可用的模型服务。[安装与系统兼容性](https://onevium.com/zh/docs/installation) · [企业与团队咨询](https://onevium.com/zh/pricing)。
 

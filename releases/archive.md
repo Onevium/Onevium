@@ -1,5 +1,7 @@
 # Earlier release notes
 
+[1.3.9 English](1.3.9.md) · [1.3.9 中文](1.3.9.zh-CN.md)
+
 [1.3.8 English](1.3.8.md) · [1.3.8 中文](1.3.8.zh-CN.md)
 
 [1.3.7 English](1.3.7.md) · [1.3.7 中文](1.3.7.zh-CN.md) · [All recent versions](../CHANGELOG.md)

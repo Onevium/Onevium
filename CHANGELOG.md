@@ -1,5 +1,13 @@
 # Release history / 版本记录
 
+## 1.3.9
+
+新增输入框伙伴、Claude Opus 5.6 和 Sonnet 5.6。内置浏览器可跟随 AI 光标、单独停止一个标签页的操作。修复子会话权限丢失、重复确认和 Codex 长任务提前超时等问题。
+
+Meet the composer companion, try Claude Opus 5.6 and Sonnet 5.6, and follow or stop AI actions in a browser tab. Fixed lost child session permissions, repeated prompts and premature timeouts on long Codex tasks.
+
+[中文更新与升级须知](releases/1.3.9.zh-CN.md) · [English release and upgrade notes](releases/1.3.9.md)
+
 ## 1.3.8
 
 增强多级任务委派和子会话结果汇总，区分本机账号与 API 连接，新增 Qwen3-ASR 本地语音识别。修复重复执行和重启后模型选择丢失等问题。

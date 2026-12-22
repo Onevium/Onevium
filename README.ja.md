@@ -10,7 +10,7 @@
 
 **Local-first（ローカルファースト）**のデスクトップAIワークスペース。複数のモデル、ブラウザー、ファイル、業務ツールを同じプロジェクトにまとめ、コード作成、調査、画像制作を進めながら成果を確認できます。
 
-**[Oneviumをダウンロード](https://github.com/Onevium/Onevium/releases/latest)** · [はじめに（英語）](https://onevium.com/docs/getting-started) · [更新情報（英語）](releases/1.3.8.md)
+**[Oneviumをダウンロード](https://github.com/Onevium/Onevium/releases/latest)** · [はじめに（英語）](https://onevium.com/docs/getting-started) · [更新情報（英語）](releases/1.3.9.md)
 
 macOS（Apple Silicon / Intel）· Windows x64
 
@@ -60,23 +60,34 @@ Oneviumはすでに、**カスタマーサービス、物流、越境広告の�
 
 </details>
 
-## v1.3.8 の新機能
+## v1.3.9 の新機能
+
+- **入力欄のパートナー** — 文字入力やタスクの進み具合に合わせて、毛糸の星が動きます。設定で着せ替えたり、非表示にしたりできます。
+- **Claude 5.6** — Opus 5.6 と Sonnet 5.6 に対応しました。更新後も独自のモデル設定が引き継がれます。
+- **内蔵ブラウザー** — AI の操作をカーソルで追い、タブごとに停止できます。スクリーンショットにはカーソルや光の演出は写りません。
+
+[更新情報（英語）](releases/1.3.9.md)
+
+<details>
+<summary>v1.3.8 の新機能</summary>
 
 子セッションに作業を段階的に割り当て、追加の指示を送り、待機中の指示を取り消せます。結果もまとめて確認できます。AI サービスではローカルアカウントと API 接続を分けて表示し、対応するアカウントの残り利用枠を確認できます。音声入力に Qwen3-ASR を追加しました。
 
 [更新情報（英語）](releases/1.3.8.md)
 
+</details>
+
 ## Oneviumをダウンロード
 
-**現在の安定版：1.3.8。** [変更内容とアップグレードの注意事項（英語）](releases/1.3.8.md)。
+**現在の安定版：1.3.9。** [変更内容とアップグレードの注意事項（英語）](releases/1.3.9.md)。
 
 | プラットフォーム | ダウンロード |
 | --- | --- |
-| macOS · Apple Silicon | [arm64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-arm64.dmg) |
-| macOS · Intel | [x64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-1.3.8-x64.dmg) |
-| Windows · x64 | [EXEをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.8/Onevium-Setup-1.3.8.exe) |
+| macOS · Apple Silicon | [arm64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-1.3.9-arm64.dmg) |
+| macOS · Intel | [x64 DMGをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-1.3.9-x64.dmg) |
+| Windows · x64 | [EXEをダウンロード](https://github.com/Onevium/Onevium/releases/download/v1.3.9/Onevium-Setup-1.3.9.exe) |
 
-更新前にデータフォルダー全体をバックアップしてください。1.3.8 のテスト版や旧アドホック署名版をお使いの場合は、アプリを終了し、データを残して手動で上書きインストールしてください。[更新と復元の手順（英語）](https://onevium.com/docs/installation#updates)
+更新前にデータフォルダー全体をバックアップしてください。1.3.9 のテスト版や旧アドホック署名版をお使いの場合は、アプリを終了し、データを残して手動で上書きインストールしてください。更新後のデータベースは 1.3.8 では開けません。[更新と復元の手順（英語）](https://onevium.com/docs/installation#updates)
 
 現在の安定版には、LinuxおよびWindows arm64向けのインストーラーはありません。インストール後にアカウントへのサインインまたはライセンスの有効化を行い、利用できるモデルサービスを接続してください。[インストールと互換性（英語）](https://onevium.com/docs/installation) · [企業・チーム向けのお問い合わせ（英語）](https://onevium.com/pricing)。
 
